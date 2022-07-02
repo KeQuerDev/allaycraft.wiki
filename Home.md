@@ -1,4 +1,4 @@
-### 3
-## 2
-# 1
+# Poradnik Personelu
+# Poradnik Gracz
+# Poradnik VIP, MVP, SPONSOR
 
